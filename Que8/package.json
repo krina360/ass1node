@@ -1,0 +1,13 @@
+{
+  "name": "packagescript",
+  "version": "1.0.0",
+  "main": "server.js",
+
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js",
+    "hello": "echo Hello User",
+    "welcome": "echo Welcome to NodeJS",
+    "info": "echo This is a custom script"
+  }
+}
